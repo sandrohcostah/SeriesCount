@@ -254,7 +254,7 @@ fun AppLogic(context: Context) {
                             strokeWidth = 5.dp
                         )
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                            Text("Descanso", style = MaterialTheme.typography.caption2, color = Color.Gray)
+                            Text("Descanso $serieAtual / $numSeries", style = MaterialTheme.typography.caption2, color = Color.Gray)
                             Text(text = formatTime(tempoRestante), style = MaterialTheme.typography.display2.copy(fontSize = 40.sp, fontWeight = FontWeight.Bold), color = MaterialTheme.colors.primary)
                             Spacer(modifier = Modifier.height(8.dp))
                             CompactButton(onClick = { pularDescanso() }, colors = ButtonDefaults.secondaryButtonColors()) { Text("Pular", style = MaterialTheme.typography.caption2) }
